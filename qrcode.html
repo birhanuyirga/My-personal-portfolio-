@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css code/qrcode.css">
+</head>
+<body>
+    <div class="container">
+        <div class="qrcode">
+            <h1>best qr code generator</h1>
+            <input type="text" placeholder="paste your text or url" id="qrtext">
+            <div class="image" id="image">
+                <img src="" alt="" id="qrimage">
+            </div>
+            <button onclick="qrgenerate()">qr generator</button>
+        </div>
+    </div>
+    <script>
+        let text=document.getElementById('qrtext');
+        let qrcode=document.getElementById('qrimage');
+       
+        function qrgenerate(){
+            qrcode.src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data="+text.value;
+        }
+    </script>
+</body>
+</html>
